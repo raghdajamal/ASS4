@@ -1,0 +1,35 @@
+.root {
+    -fx-background-color: #F4F8FF;
+}
+
+.title-label {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1B3C73;
+}
+
+.button {
+    -fx-background-color: #1B3C73;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #4A6FA5;
+}
+
+.text-field {
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+}
+
+.date-picker {
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+}
+
+.table-view {
+    -fx-background-color: white;
+}

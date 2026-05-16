@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox spacing="15" xmlns="http://javafx.com/javafx/8"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="controllers.EnrollmentFXMLController"
+      stylesheets="@../styles/style.css">
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label text="Student Course Enrollment System"
+           styleClass="title-label"/>
+
+    <HBox spacing="10">
+        <TextField fx:id="studentIdField" promptText="Student ID"/>
+        <TextField fx:id="courseIdField" promptText="Course ID"/>
+        <DatePicker fx:id="datePicker" promptText="Enrollment Date"/>
+    </HBox>
+
+    <HBox spacing="10">
+        <Button text="Add" onAction="#addEnrollment"/>
+        <Button text="Update" onAction="#updateEnrollment"/>
+        <Button text="Delete" onAction="#deleteEnrollment"/>
+        <Button text="Clear" onAction="#clearFields"/>
+    </HBox>
+
+    <TableView fx:id="tableView" onMouseClicked="#fillFieldsFromTable">
+        <columns>
+            <TableColumn fx:id="idColumn" text="ID" prefWidth="100"/>
+            <TableColumn fx:id="studentColumn" text="Student ID" prefWidth="180"/>
+            <TableColumn fx:id="courseColumn" text="Course ID" prefWidth="180"/>
+            <TableColumn fx:id="dateColumn" text="Enrollment Date" prefWidth="200"/>
+        </columns>
+    </TableView>
+
+</VBox>
+
